@@ -1,0 +1,50 @@
+:root {
+  /* Couleurs - Thème KUPIKA */
+  --primary: #027f02;
+  --primary-dark: #016301;
+  --primary-light: #039c03;
+  --primary-hover: #016301;
+  --secondary: #1a1a2e;
+  --secondary-light: #2d2d44;
+  
+  --white: #FFFFFF;
+  --light: #F8F9FA;
+  --gray: #E9ECEF;
+  --dark: #6C757D;
+  --black: #212529;
+  --success: #027f02;
+  --danger: #E74C3C;
+  --warning: #F1C40F;
+  --gold: #FFD700;
+  
+  /* Ombres */
+  --shadow-sm: 0 2px 4px rgba(2, 127, 2, 0.08);
+  --shadow-md: 0 4px 15px rgba(2, 127, 2, 0.12);
+  --shadow-lg: 0 8px 30px rgba(2, 127, 2, 0.15);
+  --shadow-xl: 0 15px 50px rgba(2, 127, 2, 0.2);
+  
+  /* Espacements */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-xxxl: 64px;
+  
+  /* Typographie */
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-sm: 14px;
+  --font-md: 16px;
+  --font-lg: 20px;
+  --font-xl: 24px;
+  --font-xxl: 32px;
+  --font-xxxl: 48px;
+  --font-hero: 56px;
+  
+  /* Bordures */
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 50%;
+}
